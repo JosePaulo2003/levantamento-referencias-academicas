@@ -1,0 +1,46 @@
+
+5. Realiza o download do arquivo no navegador
+
+---
+
+## 🚀 Como Usar
+
+1. Abra a página web que deseja analisar
+2. Abra o **Console do Navegador** (`F12` → Console)
+3. Cole o script JavaScript completo
+4. Pressione **Enter**
+5. O arquivo será baixado automaticamente
+
+---
+
+## 📦 Tecnologias Utilizadas
+
+- JavaScript (Vanilla)
+- API do DOM
+- Blob API para geração de arquivos
+
+---
+
+## 📌 Possíveis Aplicações
+
+- Trabalhos acadêmicos
+- Iniciação científica
+- Revisões de literatura
+- Mapeamento temático educacional
+- Apoio a projetos de pesquisa em Computação na Educação
+
+---
+
+## 🛠️ Melhorias Futuras
+
+- Exportação em `.csv` ou `.json`
+- Interface gráfica para seleção de categorias
+- Customização dinâmica de palavras-chave
+- Análise estatística das ocorrências
+- Compatibilidade com múltiplas páginas
+
+---
+
+## 📄 Licença
+
+Este projeto é de uso livre para fins educacionais e acadêmicos.
